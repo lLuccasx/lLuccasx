@@ -1,32 +1,41 @@
 ﻿# Olá, eu sou Lucas 👋
 
-Desenvolvedor em formação e criador do projeto **Água Viva**, uma plataforma comunitária para registrar e acompanhar ocorrências de saneamento básico no Norte de Minas Gerais.
+Desenvolvedor em formação no Norte de Minas Gerais.
 
-## Projeto em destaque
+Criei o **Água Viva**, uma plataforma comunitária para registrar, acompanhar e priorizar ocorrências de saneamento básico.
 
-### Água Viva
+## 🌊 Projeto em destaque
 
-Plataforma criada para aproximar moradores, gestores públicos e equipes técnicas em situações relacionadas a água, esgoto e infraestrutura urbana.
+<a href="https://github.com/lLuccasx/agua-viva">
+  <img alt="Água Viva" src="https://img.shields.io/badge/Água%20Viva-Projeto%20de%20TCC-315b43?style=for-the-badge&labelColor=f3eee3">
+</a>
 
-- JavaScript e HTML/CSS
-- Node.js e SQLite
-- Supabase
-- Responsividade mobile
-- Login de moradores e administradores
-- Atendimento com inteligência artificial
-- Prioridade comunitária por denúncias
-- Painel de notícias regionais
+O projeto aproxima moradores e equipes responsáveis por água e esgoto, oferecendo:
 
-🔗 [Ver projeto](https://github.com/lLuccasx/agua-viva)
+- Registro de ocorrências por município e bairro
+- Login para moradores e administradores
+- Área administrativa com atualização de status
+- Sistema de denúncias com casos prioritários
+- Atendimento por telefone, WhatsApp e e-mail
+- Assistente virtual com respostas rápidas
+- Notícias e orientações regionais
+- Interface responsiva para computador e celular
 
-## Tecnologias
+[![Abrir repositório](https://img.shields.io/badge/GitHub-Abrir%20projeto-668a54?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lLuccasx/agua-viva)
 
-`JavaScript` `HTML` `CSS` `Node.js` `SQLite` `Supabase` `Git` `GitHub`
+## 🛠️ Tecnologias
 
-## Objetivo
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=111111)
 
-Construir soluções digitais simples, profissionais e úteis para a comunidade.
+## 🎯 Objetivo
 
-## Contato
+Desenvolver soluções digitais simples, profissionais e úteis para comunidades reais.
 
-GitHub: [@lLuccasx](https://github.com/lLuccasx)
+## 📫 Contato
+
+[![GitHub](https://img.shields.io/badge/GitHub-lLuccasx-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lLuccasx)
