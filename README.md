@@ -1,6 +1,8 @@
 ﻿# Olá, eu sou Lucas 👋
 
-Desenvolvedor em formação no Norte de Minas Gerais.
+Desenvolvedor em formação no Norte de Minas Gerais, com aproximadamente 2 anos de estudo em tecnologia e formação em Administração.
+
+Atuo como estudante multidisciplinar, unindo pensamento administrativo, organização de processos e desenvolvimento de soluções digitais voltadas para problemas reais.
 
 Criei o **Água Viva**, uma plataforma comunitária para registrar, acompanhar e priorizar ocorrências de saneamento básico.
 
@@ -31,6 +33,22 @@ O projeto aproxima moradores e equipes responsáveis por água e esgoto, oferece
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=111111)
+
+## 💼 Minha trajetória
+
+- Estudo desenvolvimento há cerca de 2 anos
+- Experiência prática em evolução de projetos web
+- Formação em Administração
+- Interesse em sistemas comunitários, gestão e tecnologia
+- Experiência prática com desenvolvimento de interfaces, banco de dados e integração frontend/backend
+
+## 📚 Evolução dos projetos
+
+- **CursoIACS:** projeto de estudos relacionado a desenvolvimento e aprendizagem prática
+- **Instituto-Coffee-Store:** um dos primeiros projetos de interface e código web
+- **Água Viva:** projeto mais completo, usado como Trabalho de Conclusão de Curso
+
+Minha evolução está direcionada a criar produtos cada vez mais completos, acessíveis e profissionais.
 
 ## 🎯 Objetivo
 
